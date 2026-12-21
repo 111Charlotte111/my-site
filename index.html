@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的主页 · HYJ</title>
+  <style>
+    /* ===== 这里是 CSS：管"长什么样" ===== */
+    :root {
+      --bg: #0b1020;           /* 背景色 */
+      --text: #e8ecf8;         /* 文字色 */
+      --muted: #9aa5c3;        /* 次要文字 */
+      --accent: #ff7a59;       /* 主色（试试改成 #ff7a59） */
+      --accent2: #b26bff;      /* 辅色 */
+      --card: rgba(255, 255, 255, 0.05);
+      --line: rgba(255, 255, 255, 0.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: radial-gradient(1200px 600px at 20% -10%, rgba(110,168,255,.25), transparent 60%),
+                  radial-gradient(900px 500px at 90% 10%, rgba(178,107,255,.18), transparent 55%),
+                  var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+
+    header { display: flex; justify-content: space-between; align-items: center; padding: 28px 0; }
+    .logo { font-weight: 700; letter-spacing: .5px; }
+    .logo span { color: var(--accent); }
+    nav { display: flex; gap: 22px; font-size: 14px; color: var(--muted); }
+    nav a:hover { color: var(--text); }
+
+    .hero { padding: 90px 0 70px; }
+    .badge {
+      display: inline-block; padding: 4px 12px; border-radius: 999px;
+      border: 1px solid var(--line); background: var(--card);
+      color: var(--accent); font-size: 13px; margin-bottom: 18px;
+    }
+    .hero h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.2; margin-bottom: 16px; }
+    .hero h1 em {
+      font-style: normal;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero p { color: var(--muted); font-size: 18px; max-width: 560px; margin-bottom: 28px; }
+    .btns { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      padding: 11px 22px; border-radius: 12px; font-size: 15px;
+      border: 1px solid var(--line); background: var(--card);
+      transition: transform .2s ease, border-color .2s ease;
+    }
+    .btn:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .btn.primary {
+      border: none; color: #06101f; font-weight: 700;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+    }
+
+    section { padding: 40px 0; }
+    h2 { font-size: 22px; margin-bottom: 8px; }
+    .sub { color: var(--muted); font-size: 14px; margin-bottom: 22px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+      padding: 20px; transition: transform .2s ease, border-color .2s ease;
+    }
+    .card:hover { transform: translateY(-4px); border-color: var(--accent); }
+    .card h3 { font-size: 16px; margin-bottom: 6px; }
+    .card p { color: var(--muted); font-size: 14px; }
+    .card .emoji { font-size: 22px; margin-bottom: 10px; display: inline-block; }
+
+    .timeline { border-left: 1px solid var(--line); margin-top: 12px; padding-left: 22px; display: grid; gap: 18px; }
+    .timeline li { list-style: none; }
+    .timeline strong { display: block; margin-bottom: 2px; }
+    .timeline span { color: var(--muted); font-size: 14px; }
+
+    footer { border-top: 1px solid var(--line); margin-top: 60px; padding: 28px 0 40px; color: var(--muted); font-size: 14px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+    @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } .hero { padding: 60px 0 40px; } nav { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">我的<span>主页</span></div>
+      <nav>
+        <a href="#about">关于我</a>
+        <a href="#learning">我在学什么</a>
+        <a href="#goal">我的目标</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="badge">AI 学习中 · Day 2</span>
+        <h1>你好，我是 <em>HYJ</em></h1>
+        <p>一位正在学习AI的碳基人。不会的很多，但每天都在往前走一点点。</p>
+        <div class="btns">
+          <a class="btn primary" href="#learning">看看我在学什么</a>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>关于我</h2>
+        <p class="sub">一句话介绍自己（改成你的）</p>
+        <p style="max-width:680px;color:var(--muted);">写在这里：你是谁、在学什么、想成为什么样的人。比如"我是 XX 大学的学生，正在学习用 AI 做网站、写内容、做视频，目标是靠自己赚到第一笔钱。"</p>
+      </section>
+
+      <section id="learning">
+        <h2>我在学什么</h2>
+        <p class="sub">三个方向，同步推进</p>
+        <div class="grid">
+          <div class="card">
+            <span class="emoji">🌐</span>
+            <h3>做网站</h3>
+            <p>用 AI 编程工具，把想法变成能打开、能分享的网页。</p>
+          </div>
+          <div class="card">
+            <span class="emoji">✍️</span>
+            <h3>做内容</h3>
+            <p>用 AI 写文章、查资料、整理思路，让表达更高效。</p>
+          </div>
+          <div class="card">
+            <span class="emoji">🎬</span>
+            <h3>做视频</h3>
+            <p>用 AI 生图、生视频，再配上剪辑，做出第一条成片。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="goal">
+        <h2>我的目标</h2>
+        <p class="sub">12 周路线图（示例，改成你自己的）</p>
+        <ul class="timeline">
+          <li><strong>第 1–3 周 · 把 AI 用顺手</strong><span>上线个人主页、产出 10 条内容、完成第一条视频</span></li>
+          <li><strong>第 4–8 周 · 做小产品</strong><span>用 API 做一个解决具体问题的小工具，上线并尝试收钱</span></li>
+          <li><strong>第 9–12 周 · 把赚钱变系统</strong><span>选一个方向深耕，做出案例、定价、找客户</span></li>
+        </ul>
+      </section>
+
+
+    </main>
+
+    <footer>
+      <span>© <span id="year"></span> HYJ · 用 AI 做的第一个网页</span>
+      <span>Made with HTML · CSS · JS</span>
+    </footer>
+  </div>
+
+  <script>
+    // 这里是一行 JS：自动把页脚的年份换成今年
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
