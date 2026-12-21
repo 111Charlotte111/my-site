@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我为什么开始学 AI · HYJ</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --text: #e8ecf8;
+      --muted: #9aa5c3;
+      --accent: #ff7a59;
+      --accent2: #b26bff;
+      --card: rgba(255, 255, 255, 0.05);
+      --line: rgba(255, 255, 255, 0.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: radial-gradient(1200px 600px at 20% -10%, rgba(110,168,255,.25), transparent 60%),
+                  radial-gradient(900px 500px at 90% 10%, rgba(178,107,255,.18), transparent 55%),
+                  var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+      line-height: 1.9;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 40px 24px 60px; }
+    .back { font-size: 14px; color: var(--muted); display: inline-block; margin-bottom: 40px; }
+    .back:hover { color: var(--text); text-decoration: none; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.35; margin-bottom: 12px; }
+    article p { margin-bottom: 18px; font-size: 17px; }
+    footer { border-top: 1px solid var(--line); margin-top: 50px; padding-top: 20px; color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="index.html">← 回到主页</a>
+    <h1>我为什么开始学 AI</h1>
+    <div class="meta">2026-12-21 · 第 1 篇</div>
+
+    <article>
+      <p>我是一名在读大学生。今天是我学 AI 的第一天。现在 AI 越来越强大，我有点难以想象以后的世界，所以想早点动手试试。</p>
+      <p>今天我用 AI 帮我改了一个个人主页的 HTML 文件。标题、名字、主色（橙红 <span style="color:#ff7a59;">#ff7a59</span>）和简介是我自己改的，联系区我删掉了。然后我把文件上传到 GitHub，建了 my-site 仓库并开了 Pages，拿到了<a href="https://111charlotte111.github.io/my-site/">公开链接</a>。</p>
+      <p>我每天能学 3 小时。接下来想学会用 AI 做网站、内容和视频，最终用 AI 赚钱。这就是我开始学 AI 的原因。</p>
+    </article>
+
+    <footer>© <span id="year"></span> HYJ · 用 AI 做的第一个网页</footer>
+  </div>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
